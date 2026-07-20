@@ -1,0 +1,17 @@
+# Data files (large / sensitive)
+*.parquet
+*.pkl
+*.joblib
+
+# Output directories
+bm_fe_output/
+bm_training_checkpoints/
+bm_training_results/
+catboost_info/
+.ipynb_checkpoints/
+
+# Raw event/actuals CSVs (optional — remove these lines if you want them tracked)
+Combined_Actuals_Without_May.parquet
+
+# OS
+.DS_Store
